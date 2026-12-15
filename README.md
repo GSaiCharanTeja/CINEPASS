@@ -66,19 +66,37 @@ Explore the individual service APIs:
 
 ## 📸 Project Screenshots
 
-Screenshots demonstrating the backend implementation and API testing will be added here.
+### Postman API Testing
 
-Suggested organization:
+**Movie API – 200 OK**
 
-```text
-docs/
-└── screenshots/
-    ├── eureka-dashboard.png
-    ├── movie-service-swagger.png
-    ├── show-service-swagger.png
-    ├── booking-service-swagger.png
-    └── api-testing.png
-```
+![Movie API](<screenshots/download (10).png>)
+
+**Show API – 200 OK**
+
+![Show API](<screenshots/download (9).png>)
+
+**Booking API – 200 OK**
+
+![Booking API](<screenshots/download (8).png>)
+
+### Swagger API Documentation
+
+**Movie Service**
+
+![Movie Service](<screenshots/download (4).png>)
+
+**Booking Service**
+
+![Booking Service](<screenshots/download (3).png>)
+
+**User Service**
+
+![User Service](<screenshots/download (2).png>)
+
+**Show Service**
+
+![Show Service](<screenshots/download (1).png>)
 
 ## ⚙️ Running Locally
 
